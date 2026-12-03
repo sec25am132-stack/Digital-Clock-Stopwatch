@@ -1,0 +1,52 @@
+{ margin: 0; padding: 0; box-sizing: border-box; }
+
+body { font-family: 'Segoe UI', Arial, sans-serif; min-height: 100vh; display: flex; justify-content: center; align-items: center; background: linear-gradient(135deg, #090e29, #172554, #312e81); color: #ffffff; padding: 25px; }
+
+.container { width: 100%; max-width: 750px; text-align: center; }
+
+h1 { font-size: 38px; margin-bottom: 35px; font-weight: 700; letter-spacing: 1px; }
+
+.card { background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.15); padding: 35px 25px; margin: 25px 0; border-radius: 22px; backdrop-filter: blur(15px); box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25); transition: transform 0.3s ease; }
+
+.card:hover { transform: translateY(-5px); }
+
+h2 { font-size: 23px; margin-bottom: 22px; color: #a5b4fc; letter-spacing: 1px; }
+
+#clock, #stopwatch { font-size: 52px; font-weight: 700; letter-spacing: 3px; margin: 20px 0; color: #ffffff; text-shadow: 0 0 20px rgba(129, 140, 248, 0.4); }
+
+#date { font-size: 17px; color: #cbd5e1; margin-top: 12px; }
+
+.buttons { display: flex; justify-content: center; gap: 15px; margin-top: 28px; flex-wrap: wrap; }
+
+button { padding: 13px 30px; border: none; border-radius: 10px; font-size: 15px; font-weight: 600; cursor: pointer; background: #818cf8; color: #101638; transition: all 0.3s ease; }
+
+button:hover { background: #c4b5fd; transform: translateY(-3px); box-shadow: 0 5px 18px rgba(129, 140, 248, 0.3); }
+
+button:active { transform: scale(0.96); }
+
+@media (max-width: 600px) { body { padding: 15px; }
+
+h1 {
+    font-size: 28px;
+}
+
+.card {
+    padding: 25px 15px;
+}
+
+#clock,
+#stopwatch {
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+.buttons {
+    gap: 10px;
+}
+
+button {
+    padding: 11px 20px;
+}
+
+
+}
